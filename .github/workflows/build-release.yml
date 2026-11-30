@@ -53,7 +53,7 @@ jobs:
 
       # 5: Use the custom build-release action
       - name: Build and Release Go Binary
-        uses: michielvha/goreleaser-action@adbe427e4b79830b4df1e8786f6c769187aa42ff # v2.0.2
+        uses: michielvha/goreleaser-action@8359f1fa49b31930efd8ef2cc26ab4ff08974240 # v2.0.3
         with:
           github-token: ${{ github.token }}
           pgp-private-key: ${{ secrets.PGP_PRIVATE_KEY }}
